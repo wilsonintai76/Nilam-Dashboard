@@ -1,0 +1,5 @@
+{
+  "name": "Nilam Dashboard",
+  "description": "A comprehensive analytics dashboard for visualizing reading records from CSV data, featuring timelines, language distribution, and top readers.",
+  "requestFramePermissions": []
+}
